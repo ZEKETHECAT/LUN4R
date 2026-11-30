@@ -1,0 +1,173 @@
+:root{
+    --sand: #dfceba;
+    --white: #f8f6f9;
+    --grey: #4f6074;
+    --lunarL: #2e4e81;
+    --lunarD: #1c3053;
+    --navy: #192d50;
+    --black: #030b16;
+
+    --shadow: #1a17140f;
+
+}
+
+
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     background-color: #f3f3f3;
+    color: #121212;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 6%;
+  background: var(--white);
+  box-shadow: 0 5px 5px var(--shadow)
+}
+
+.logo {
+  display: block;
+  width: 90px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.site-header a,
+.site-footer a {
+  color: var(--black);
+  text-decoration: none;
+}
+
+.page-header {
+    width: 100%;
+     background-color: #f3f3f3;
+     padding: 100px 20px 60px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     text-align: center;
+}
+
+.page-header { background-image: 
+  
+  linear-gradient(transparent, #042b61aa),
+   url("hero2.jpg"); }
+
+.page-header h1 {
+    font-size: 100px;
+    font-weight: 700;
+    letter-spacing: -0.02;
+    color: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:  SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+  background-color: #f8f8f8;
+  padding: 40px 20px;
+  color: #111111;
+}
+
+/* Main rounded gray container */
+.faq-container {
+  max-width: 900px
+  margin: 24px 0 50px;
+   margin-top: 30px;
+  background-color: #ececec;
+  border-radius: 12px;
+  padding: 30px 50px;
+}
+
+/* Individual FAQ row with bottom border */
+.faq-item {
+  border-bottom: 1px solid #dcdcdc;
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+/* Question row */
+.faq-question {
+  list-style: none; /* Removes default browser triangle */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Hide default triangle in Safari */
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+/* Circular arrow button (Closed state) */
+.faq-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: #dfdfdf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-left: 16px;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+/* Chevron arrow drawn with CSS */
+.faq-icon::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid #555555;
+  border-bottom: 1.5px solid #555555;
+  transform: rotate(45deg);
+  margin-top: -2px;
+  transition: border-color 0.25s ease;
+}
+
+/* Active / Open State */
+.faq-item[open] .faq-icon {
+  background-color: #111111;
+  transform: rotate(180deg);
+}
+
+.faq-item[open] .faq-icon::before {
+  border-color: #ffffff;
+}
+
+/* Answer text */
+.faq-answer {
+  padding-bottom: 24px;
+  padding-right: 40px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333333;
+}
